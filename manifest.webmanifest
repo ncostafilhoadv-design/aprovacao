@@ -1,0 +1,23 @@
+{
+  "name": "Aprovação TJSP",
+  "short_name": "Aprovação",
+  "description": "Questões, revisão e leitura para Escrevente Técnico Judiciário do TJSP",
+  "lang": "pt-BR",
+  "id": "/aprovacao/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf7f2",
+  "theme_color": "#fbf7f2",
+  "icons": [
+    { "src": "icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icone-cheio.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Meta do dia", "url": "./#/resolver", "icons": [{ "src": "icone-192.png", "sizes": "192x192" }] },
+    { "name": "Revisar", "url": "./#/revisao", "icons": [{ "src": "icone-192.png", "sizes": "192x192" }] },
+    { "name": "Refazer os erros", "url": "./#/revisao/erros", "icons": [{ "src": "icone-192.png", "sizes": "192x192" }] }
+  ]
+}
